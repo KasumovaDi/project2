@@ -1,0 +1,57 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <ImageView
+        android:id="@+id/image_nazad"
+        android:layout_width="wrap_content"
+        android:layout_height="33dp"
+        android:layout_marginTop="20dp"
+        app:srcCompat="@drawable/strelka" />
+
+    <TextView
+        android:id="@+id/name_org"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="10dp"
+        android:text="TextView"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/description_org"
+        android:text="TextView"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="16dp" />
+
+    <TextView
+        android:id="@+id/text_cayt"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:layout_marginTop="15dp"
+        android:text="Подробнее тут: https://podari-zhizn.ru/ru"
+        android:autoLink="web"
+        android:linksClickable="true"
+        android:textSize="17sp" />
+
+    <Button
+        android:id="@+id/button_org"
+        android:layout_width="297dp"
+        android:layout_height="53dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#FF6347"
+        android:text="Помочь" />
+
+
+</LinearLayout>

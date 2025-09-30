@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/text_cozdania"
+        android:layout_width="375dp"
+        android:layout_height="wrap_content"
+        android:text="Продолжите регистрацию"
+        android:textColor="#FF6347"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/user_second_name"
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:gravity="center"
+        android:hint="Введите фамилию"
+        android:inputType="text"
+        android:textSize="25sp" />
+
+    <EditText
+        android:id="@+id/user_name"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:hint="Введите имя"
+        android:inputType="text"
+        android:textSize="25sp" />
+
+    <EditText
+        android:id="@+id/user_lastName"
+        android:layout_width="320dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:hint="Введите отчество"
+        android:inputType="textEmailAddress"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/button_reg"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:backgroundTint="#FF6347"
+        android:text="Завершить регистрацию"
+        android:textSize="24sp" />
+
+
+</LinearLayout>

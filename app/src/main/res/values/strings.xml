@@ -1,0 +1,38 @@
+<resources>
+    <string name="akkaynt">Добро пожаловать, Зарегистируйтесь!</string>
+    <string name="login">Введите логин</string>
+    <string name="button_registration">Зарегистироваться</string>
+    <string name="button_voity">Войти</string>
+    <string name="password">Введите пароль</string>
+    <string name="email">Введите почту</string>
+    <string name="ect_akkaynt">Уже есть аккаунт? Войдите</string>
+    <string name="net_akkaynta">Еще нет аккаунта? Зарегистирутесь</string>
+    <string name="app_name">Приложение</string>
+    <string name="vxod">Войдите в аккаунт</string>
+    <string name="Helper">Привет, Helper</string>
+    <string name="dety">Больным детям</string>
+    <string name="family">Малоимущим семьям</string>
+    <string name="hospitale">Людям в больницах</string>
+    <string name="animals">Животным в приютах</string>
+    <string name="help">Как помочь?</string>
+    <string name="missya">Наша миссия - помощь нуждающимся</string>
+    <string name="stremlenie">Присоединяйся к нам в стремлении сделать мир лучше</string>
+    <string name="vvedenie">Мы стремимся оказывать всестороннюю поддержку больным детям и их семьям, а так же малоимущим.
+        В нашем приложении вы можете узнать о нашей деятельности, программах и способах участия в них.</string>
+    <string name="kak_help">Как мы помогаем</string>
+    <string name="purpose">Мы работаем с частными лицами и организациями. Наша цель - улучшить жизнь уязвимых людей</string>
+    <string name="child">Дети</string>
+    <string name="family_kategoria">Малоимущие семья</string>
+    <string name="donorstvo">Донорство</string>
+    <string name="ptiut">Приюты</string>
+    <string name="help_new">Есть очень много разных способов. Пожертвование — только один из них. Выберите удобный вам формат.</string>
+    <string name="podari_life">Подари жизнь</string>
+    <string name="opisanie_podari_life">Фонд специализируется на помощи детям, больным тяжёлыми заболеваниями крови (лейкемия, лимфома и другие),
+        и оказывает финансовую поддержку для лечения в России и за рубежом. Основные направления работы фонда: финансирование лечения детей,
+        закупка дорогостоящего оборудования для медицинских учреждений, пропаганда донорства костного мозга, поддержка семей больных детей</string>
+    <string name="chydo">Обыкновенное чудо</string>
+    <string name="chydo_opisanie">Благотворительный фонд «Обыкновенное чудо» оказывает помощь детям с тяжелыми заболеваниями, нуждающимся в дорогостоящем лечении и реабилитации.
+        Фонд сосредотачивается на сборе средств для оплаты медицинских услуг, предоставления протезов и ортопедических изделий, а также на организации реабилитационных мероприятий для детей.
+        Основная цель фонда – улучшить качество жизни детей и помочь им вернуться к полноценной жизни"</string>
+
+</resources>
